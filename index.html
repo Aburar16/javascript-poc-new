@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-400 min-h-screen flex items-center justify-center">  <!--min-h-screen will take the minimum height of the screen itemcenter and justify center will center the items provided in the body-->
+    <div class="bg-white p-8 rounded-lg shadow-md w-full max-w-md">  <!--bg-white will give white background p-8 will provide padding rounded-lg will give rounded corners shadow-md will give shadow effect w-full max-w-md will make the width full but maximum width will be medium-->
+        <h1 class="text-3xl font-bold mb-6 text-center text-red-500">   <!--text-3xl will make the text size 3xl font-bold will make the font bold mb-6 will give margin bottom of 6 text-center will center align the text text-red-500 will make text color red-->   
+            To-Do List
+        </h1>   
+        <div class="mb-4"> <!--mb-4 will give margin bottom of 4-->
+                <input type="text" id="todoInput" placeholder="Add a new Task" class="w-full px-3 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400">  <!--w-full will make the input take full width px-3 py-2 will provide padding border will give border rounded-md will give rounded corners focus:outline-none will remove outline on focus focus:ring-2 focus:ring-blue-400 will give blue ring on focus-->
+        </div>
+
+        <button id="addTodo" class="w-full bg-blue-500 text-white py-2 rounded-md hover:bg-blue-700 transition duration-300 mb-6"> <!--w-full will make the button take full width bg-blue-500 will give blue background text-white will make text color white py-2 will provide padding rounded-md will give rounded corners hover:bg-blue-700 will change background color on hover transition duration-300 will make the transition smooth mb-6 will give margin bottom of 6-->
+            Add Task
+
+        </button>
+        <ul id="todoList" class="space-y-2"> <!--space-y-2 will give vertical spacing between list items-->
+            <!-- To-Do items will be added here dynamically -->
+
+        </ul>
+    </div>
+   <script src="script.js"></script>
+</body>
+</html>
